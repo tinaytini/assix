@@ -1,0 +1,7 @@
+{
+    "git.ignoredRepositories": [],
+    "scm.diffDecorations": "all",
+    "files.watcherExclude": {
+        "**/node_modules/**": true
+    }
+}
